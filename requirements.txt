@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn==1.6.1
+pillow
+pytesseract
+opencv-python
+joblib
+python-multipart
+pydantic
+pydantic-settings
